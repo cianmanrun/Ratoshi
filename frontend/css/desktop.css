@@ -49,20 +49,6 @@ body.desktop {
 .desktop hr { border: 0; border-top: 1px solid var(--rule); }
 .desktop :is(.container, .content-wrapper, .content, .navbar, .microblog, .left-column, .right-column) { min-width: 0; box-sizing: border-box; }
 .desktop :is(.container, .content, .navigation-elements, .pixel-button, .music-player-box, .nice-box, .gb-form, .gb-post, .gb-sign, .mb-post, .find, input, textarea) { border-radius: 0; }
-.desktop .desktop-bar {
-  position: relative; z-index: 1000; box-sizing: border-box; flex: none; width: 100%;
-  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
-  min-height: 42px; padding: 5px clamp(10px, 2vw, 26px);
-  background: linear-gradient(var(--caption-top),var(--caption)); color: var(--caption-ink);
-  border-bottom: 2px solid #252a2c; box-shadow: inset 0 1px #aeb5b6;
-  font: 13px/1.4 var(--ui);
-}
-.desktop .desktop-bar a { display: inline-flex; align-items: center; gap: 8px; color: var(--caption-ink); text-decoration: none; }
-.desktop .desktop-bar .desktop-brand { padding-right: 14px; border-right: 1px solid #939b9c; font-weight: 700; }
-.desktop-brand img { width: 23px; height: 23px; object-fit: contain; background: #e7e9e6; border: 1px solid #dee2e2; box-shadow: 1px 1px #202526; }
-.desktop-bar nav { display: flex; flex-wrap: wrap; gap: 2px; }
-.desktop .desktop-bar nav a { padding: 3px 7px; }
-.desktop .desktop-bar nav a:hover, .desktop .desktop-bar nav a[aria-current] { background: #313a3e; outline: 1px solid #929b9c; }
 .desktop :is(.content h1, .left-column, .right-column, .gb-form, .mb-post, details) { box-sizing: border-box; }
 .desktop h1 { font: 700 clamp(20px, 2.1vw, 26px)/1.2 var(--ui); letter-spacing: -.035em; }
 .desktop h2 { font: 700 19px/1.25 var(--ui); letter-spacing: -.02em; }
@@ -201,9 +187,6 @@ body.desktop {
   .desktop .content > h1 { margin: -10px -10px 12px; }
 }
 @media (max-width: 760px) {
-  .desktop .desktop-bar { gap: 3px 8px; padding: 4px 8px; }
-  .desktop .desktop-bar .desktop-brand { padding-right: 8px; }
-  .desktop .desktop-bar nav a { padding: 3px 5px; }
   .desktop:is([data-screen="home"],[data-screen="skills"],[data-screen="document"]) { height: auto; min-height: 100dvh; overflow: visible; }
   .desktop:is([data-screen="home"],[data-screen="skills"],[data-screen="document"]) > .container { grid-template-columns: minmax(0,1fr); width: calc(100% - 12px); margin: 7px auto; padding: 6px; gap: 8px; overflow: visible; flex: none; }
   .desktop .container > .navbar, .desktop .container > .content-wrapper { height: auto !important; overflow: visible; width: 100%; }
