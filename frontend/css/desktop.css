@@ -196,8 +196,7 @@ body.desktop {
   .desktop .image-with-text { flex-wrap: wrap; }
   .desktop .content-wrapper .content { overflow-x: auto; }
   .desktop .content .image-with-text > div { max-width: 100%; }
-  .desktop[data-screen="home"] .bottom-overlay { position: static; order: 3; margin: 0 !important; width: 100%; }
-  .desktop[data-screen="home"] .bottom-overlay:has(.casio-tv-container) { order: 2; }
+  .desktop[data-screen="home"] .bottom-overlay { position: static; order: 2; margin: 0 !important; width: 100%; }
   .desktop .container > .navbar .music-player-box { max-width: none; }
   .desktop[data-screen="article"] .container { grid-template-columns: minmax(0,1fr); gap: 8px; }
   .desktop[data-screen="article"] .left-column { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
@@ -220,7 +219,3 @@ body.desktop {
   .desktop .desktop-intro img[width="252"] { width: 108px; }
 }
 .desktop .navigation-elements .marquee-nonpause p { text-align: left; }
-@media (min-width: 761px) {
-  .desktop[data-screen="home"] > .container { margin-bottom: 36px; }
-  .desktop .bottom-overlay:has(> hr) { z-index: 1; }
-}
