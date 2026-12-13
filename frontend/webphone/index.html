@@ -8,13 +8,16 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="../css/DotGothic16.css">
   <title>Fattoo's Webphone</title>
+  <link rel="stylesheet" href="../css/desktop.css?v=1">
+  <script defer src="../js/theme.js?v=desktop1"></script>
+  <script defer src="../js/desktop.js?v=1"></script>
 </head>
-<body>
+<body class="desktop" data-screen="phone">
 <div class="phone-container">
-	<a id="contacts-button" href="directory.html" target="screen"></a>
-	<a id="call-button" href="call.html" target="screen"></a>
+	<a aria-label="Contacts" id="contacts-button" href="directory.html" target="screen"></a>
+	<a aria-label="Dial screen" id="call-button" href="call.html" target="screen"></a>
 	<div class="device-content">
-  <iframe src="call.html" style="width: 100%; height: 100%; border: none; box-sizing: border-box;  margin: 0;" name="screen"></iframe>
+  <iframe title="Webphone screen" src="call.html" style="width: 100%; height: 100%; border: none; box-sizing: border-box;  margin: 0;" name="screen"></iframe>
 	</div>
 </div>
 

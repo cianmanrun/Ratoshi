@@ -88,8 +88,10 @@ body.dark .container { border: 1px solid #5f93b3; }
 body.dark ::-webkit-scrollbar-track { background: #1c1c26; }
 body.dark ::-webkit-scrollbar-thumb { background: #5f93b3; border: 2px solid #1c1c26; }
 </style>
+  <link rel="stylesheet" href="../css/desktop.css?v=1">
+  <script defer src="../js/theme.js?v=desktop1"></script>
 </head>
-<body>
+<body class="desktop" data-screen="feed">
 <div class="container">
 	<div style="width: 100%">
         <header>
@@ -140,11 +142,7 @@ body.dark ::-webkit-scrollbar-thumb { background: #5f93b3; border: 2px solid #1c
 	</div>
 	</div>
 </div>
-<script src="../js/theme.js"></script>
-<script>
-window.addEventListener('storage', function(e){
-  if (e.key === 'dark-mode-enabled') document.body.classList.toggle('dark', e.newValue === 'true');
-});
-</script>
+
+
 </body>
 </html>

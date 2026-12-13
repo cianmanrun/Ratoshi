@@ -1,20 +1,21 @@
 (() => {
-  const storageKey = 'dark-mode-enabled';
-  const className = 'dark';
+  const key = 'dark-mode-enabled';
   const body = document.body;
-
-  const saved = localStorage.getItem(storageKey);
-  if (saved === 'true') {
-    body.classList.add(className);
+  const button = document.getElementById('theme-toggle');
+  function apply(enabled) {
+    body.classList.toggle('dark', enabled);
+    if (button) {
+      button.setAttribute('aria-label', 'Dark theme');
+      button.setAttribute('aria-pressed', String(enabled));
+    }
   }
-
-  function toggleDarkMode() {
-    const enabled = body.classList.toggle(className);
-    localStorage.setItem(storageKey, enabled);
-  }
-
-  const toggleBtn = document.getElementById('theme-toggle');
-  if (toggleBtn) {
-    toggleBtn.addEventListener('click', toggleDarkMode);
-  }
+  apply(localStorage.getItem(key) === 'true');
+  if (button) button.addEventListener('click', () => {
+    const enabled = !body.classList.contains('dark');
+    apply(enabled);
+    localStorage.setItem(key, String(enabled));
+  });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) apply(localStorage.getItem(key) === 'true');
+  });
 })();

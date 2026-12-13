@@ -23,8 +23,11 @@ PAGE = """<!DOCTYPE html>
 \t<meta name="viewport" content="width=device-width, initial-scale=1.0">
 \t<title>{title}</title>
 \t<link rel="stylesheet" href="../../../articles/static/style.css">
+  <link rel="stylesheet" href="../../../css/desktop.css?v=1">
+  <script defer src="../../../js/theme.js?v=desktop1"></script>
+  <script defer src="../../../js/desktop.js?v=1"></script>
 </head>
-<body>
+<body class="desktop" data-screen="article">
 \t<div class="container">
 \t        <div class="left-column">
 \t\t\t <img src="../../../assets/images/fattoo.png" width="60" style="height:auto;">
