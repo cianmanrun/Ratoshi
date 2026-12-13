@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="remove-sky" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <!-- Separate the warm stars from the cyan sky without recoloring the stars. -->
+    <feColorMatrix in="SourceGraphic" result="stars" type="matrix" values="
+      1  0    0    0  0
+      0  1    0    0  0
+      0  0    1    0  0
+      7 -3.5 -3.5  0  1"/>
+    <!-- The palest blue-white glints are brighter than the sky in the green channel. -->
+    <feColorMatrix in="SourceGraphic" result="glints" type="matrix" values="
+      1  0  0  0  0
+      0  1  0  0  0
+      0  0  1  0  0
+      0 10  0  0 -8.9"/>
+    <feComposite in="stars" in2="glints" operator="over"/>
+  </filter>
+</svg>

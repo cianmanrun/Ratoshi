@@ -22,11 +22,20 @@ body {
     flex-direction: column;
     align-items: center;
     line-height: 1.6;
-    background-color: #7db2d4;
-    background-image: url('../assets/background/star-bg-blue.webp');
-    background-repeat: repeat;
-    background-attachment: fixed;
+    background-color: #000000;
+    isolation: isolate;
     height: 100vh;
+}
+
+/* Keep the original animated stars on a layer behind the page. */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: url('../assets/background/star-bg-blue.webp') repeat;
+    filter: url('../assets/background/star-field.svg#remove-sky');
 }
 
 u {
@@ -398,12 +407,7 @@ background-image:  url('../assets/background/shape_2_3.png');
 
 
 body.dark {
-    background-color: #121217;
     color: white;
-    background-color: #355a73;
-    background-image: url('../assets/background/star-bg-blue.webp');
-    background-repeat: repeat;
-    background-attachment: fixed;
 }
 
 body.dark .container {
